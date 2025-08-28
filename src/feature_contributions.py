@@ -12,6 +12,9 @@ from sklearn.linear_model import LinearRegression
 from sklearn.linear_model import Ridge
 from sklearn.linear_model import Lasso
 
+LIMIT_OVERFIT = 0.5     # Do better on the training set by more than 10%
+LIMIT_UNDERFIT = 0.5    # Do better on the testing set by more than 10% ?
+
 train = pd.read_csv('price_predictor/src/data/house_prices/train.csv')
 test = pd.read_csv('price_predictor/src/data/house_prices/test.csv')
 
@@ -65,6 +68,9 @@ categoric_pipeline = Pipeline([
     ("scaler", OneHotEncoder(handle_unknown="ignore"))
 ])
 
+overfit = [[],[],[]]
+underfit = [[], [], []]
+wellfit = [[], [], []]
 
 training_scores = [[], [], []]
 testing_scores = [[], [], []]
@@ -103,8 +109,21 @@ for i, feature in enumerate(all_features):
     for j, predictor in enumerate(predictors):
         predictor.fit(X_train, y_train)
         
-        training_scores[j].append(predictor.score(X_train, y_train))
-        testing_scores[j].append(predictor.score(X_test, y_test))
+        s_train = predictor.score(X_train, y_train)
+        s_test = predictor.score(X_test, y_test)
+        
+        training_scores[j].append(s_train)
+        testing_scores[j].append(s_test)
+        
+        if ((s_train - s_test) / s_train) > LIMIT_OVERFIT:
+            overfit[j].append(feature)
+        elif ((s_test - s_train) / s_test) > LIMIT_UNDERFIT:
+            underfit[j].append(feature)
+        else:
+            wellfit[j].append(feature)
+
+for m in wellfit:
+    print(m)
         
 bar_width = 0.1  # Width of each individual bar
 r = []

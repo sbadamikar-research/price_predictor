@@ -15,8 +15,9 @@ train = pd.read_csv('price_predictor/src/data/house_prices/train.csv')
 test = pd.read_csv('price_predictor/src/data/house_prices/test.csv')
 
 # Feature selection and separation
-numeric_features = ['YrSold', 'MoSold', 'LotArea', 'BedroomAbvGr']
-categoric_features = []
+
+numeric_features = ['LotFrontage', 'LotArea', 'OverallQual', 'YearBuilt', 'YearRemodAdd', 'MasVnrArea', 'BsmtFinSF1', 'TotalBsmtSF', '1stFlrSF', '2ndFlrSF', 'GrLivArea', 'FullBath', 'HalfBath', 'BedroomAbvGr', 'KitchenAbvGr', 'TotRmsAbvGrd', 'Fireplaces', 'GarageYrBlt', 'GarageCars', 'GarageArea', 'WoodDeckSF', 'OpenPorchSF', 'YrSold']
+categoric_features = ['MSSubClass', 'MSZoning', 'LotShape', 'LandContour', 'LandSlope', 'Neighborhood', 'Condition1', 'BldgType', 'HouseStyle', 'RoofStyle', 'Exterior1st', 'Exterior2nd', 'MasVnrType', 'ExterQual', 'ExterCond', 'Foundation', 'BsmtQual', 'BsmtCond', 'BsmtExposure', 'BsmtFinType1', 'Heating', 'HeatingQC', 'CentralAir', 'Electrical', 'KitchenQual', 'Functional', 'GarageType', 'GarageFinish', 'PavedDrive', 'SaleType', 'SaleCondition']
 
 all_features = numeric_features + categoric_features
 

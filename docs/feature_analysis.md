@@ -1,0 +1,243 @@
+MSZoning
+    Imputation: 
+    - Missing
+    Encoding:
+Street
+    Imputation:
+    Encoding:
+Alley
+    Imputation:
+    Encoding:
+LotShape
+    Imputation:
+    Encoding:
+LandContour
+    Imputation:
+    Encoding:
+Utilities
+    Imputation:
+    Encoding:
+LotConfig
+    Imputation:
+    Encoding:
+LandSlope
+    Imputation:
+    Encoding:
+Neighborhood
+    Imputation:
+    Encoding:
+Condition1
+    Imputation:
+    Encoding:
+Condition2
+    Imputation:
+    Encoding:
+BldgType
+    Imputation:
+    Encoding:
+HouseStyle
+    Imputation:
+    Encoding:
+RoofStyle
+    Imputation:
+    Encoding:
+RoofMatl
+    Imputation:
+    Encoding:
+Exterior1st
+    Imputation:
+    Encoding:
+Exterior2nd
+    Imputation:
+    Encoding:
+MasVnrType
+    Imputation:
+    Encoding:
+ExterQual
+    Imputation:
+    Encoding:
+ExterCond
+    Imputation:
+    Encoding:
+Foundation
+    Imputation:
+    Encoding:
+BsmtQual
+    Imputation:
+    Encoding:
+BsmtCond
+    Imputation:
+    Encoding:
+BsmtExposure
+    Imputation:
+    Encoding:
+BsmtFinType1
+    Imputation:
+    Encoding:
+BsmtFinType2
+    Imputation:
+    Encoding:
+Heating
+    Imputation:
+    Encoding:
+HeatingQC
+    Imputation:
+    Encoding:
+CentralAir
+    Imputation:
+    Encoding:
+Electrical
+    Imputation:
+    Encoding:
+KitchenQual
+    Imputation:
+    Encoding:
+Functional
+    Imputation:
+    Encoding:
+FireplaceQu
+    Imputation:
+    Encoding:
+GarageType
+    Imputation:
+    Encoding:
+GarageFinish
+    Imputation:
+    Encoding:
+GarageQual
+    Imputation:
+    Encoding:
+GarageCond
+    Imputation:
+    Encoding:
+PavedDrive
+    Imputation:
+    Encoding:
+PoolQC
+    Imputation:
+    Encoding:
+Fence
+    Imputation:
+    Encoding:
+MiscFeature
+    Imputation:
+    Encoding:
+SaleType
+    Imputation:
+    Encoding:
+SaleCondition
+    Imputation:
+    Encoding:
+
+
+MSSubClass
+    Imputation:
+    - KNN with Target, YrBuilt, NumberOfBedrooms, Floors
+    Encoding:
+LotFrontage
+    Imputation:
+    - Model with LotArea
+    Encoding:
+LotArea
+    Imputation:
+    - Model with Target, LotFrontage
+    Encoding:
+OverallQual
+    Imputation:
+    Encoding:
+OverallCond
+    Imputation:
+    Encoding:
+YearBuilt
+    Imputation:
+    Encoding:
+YearRemodAdd
+    Imputation:
+    Encoding:
+MasVnrArea
+    Imputation:
+    Encoding:
+BsmtFinSF1
+    Imputation:
+    Encoding:
+BsmtFinSF2
+    Imputation:
+    Encoding:
+BsmtUnfSF
+    Imputation:
+    Encoding:
+TotalBsmtSF
+    Imputation:
+    Encoding:
+1stFlrSF
+    Imputation:
+    Encoding:
+2ndFlrSF
+    Imputation:
+    Encoding:
+LowQualFinSF
+    Imputation:
+    Encoding:
+GrLivArea
+    Imputation:
+    Encoding:
+BsmtFullBath
+    Imputation:
+    Encoding:
+BsmtHalfBath
+    Imputation:
+    Encoding:
+FullBath
+    Imputation:
+    Encoding:
+HalfBath
+    Imputation:
+    Encoding:
+BedroomAbvGr
+    Imputation:
+    Encoding:
+KitchenAbvGr
+    Imputation:
+    Encoding:
+TotRmsAbvGrd
+    Imputation:
+    Encoding:
+Fireplaces
+    Imputation:
+    Encoding:
+GarageYrBlt
+    Imputation:
+    Encoding:
+GarageCars
+    Imputation:
+    Encoding:
+GarageArea
+    Imputation:
+    Encoding:
+WoodDeckSF
+    Imputation:
+    Encoding:
+OpenPorchSF
+    Imputation:
+    Encoding:
+EnclosedPorch
+    Imputation:
+    Encoding:
+3SsnPorch
+    Imputation:
+    Encoding:
+ScreenPorch
+    Imputation:
+    Encoding:
+PoolArea
+    Imputation:
+    Encoding:
+MiscVal
+    Imputation:
+    Encoding:
+MoSold
+    Imputation:
+    Encoding:
+YrSold
+    Imputation:
+    Encoding:
